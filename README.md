@@ -5,7 +5,7 @@
 
 <a href="PORTFOLIO_URL"><img src="assets/banner.svg" width="100%" alt="Shamim. A pixel art desk at night with a monitor showing a saliency heatmap, a microscope and a cup of tea."></a>
 
-I'm **Shamim**, an aspiring MSc/PhD candidate from Rajshahi, Bangladesh. My work sits where **machine learning** meets **explainable AI**, with a focus on **AI in healthcare**.
+I'm **Shamim**, an aspiring MSc/PhD candidate from Rajshahi, Bangladesh. My work sits where **Artificial Intelligence** and **machine learning** with a focus on **AI in healthcare**.
 
 I'm also building [**ChinhoLT**](https://github.com/sh-bd/CHINHOLT_REPO), a real-time Bangla Sign Language recognizer trained on BdSLW401 that runs entirely in the browser ([try it live](CHINHOLT_LIVE_URL)).
 
