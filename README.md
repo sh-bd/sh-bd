@@ -5,11 +5,11 @@
 
 <a href="PORTFOLIO_URL"><img src="assets/banner.svg" width="100%" alt="Shamim. A pixel art desk at night with a monitor showing a saliency heatmap, a microscope and a cup of tea."></a>
 
-I'm **Shamim**, an aspiring MSc/PhD candidate from Rajshahi, Bangladesh. My work sits where **Artificial Intelligence** and **machine learning** with a focus on **AI in healthcare**.
+I'm **Shamimul Haque**, an aspiring MSc/PhD candidate from Rajshahi, Bangladesh. My researach interest lie in **Artificial Intelligence** and **machine learning** with a focus on **AI in healthcare**.
 
 I'm also building [**ChinhoLT**](https://github.com/sh-bd/CHINHOLT_REPO), a real-time Bangla Sign Language recognizer trained on BdSLW401 that runs entirely in the browser ([try it live](CHINHOLT_LIVE_URL)).
 
-I like contributing to open source, experimenting with Linux, and bringing research and software engineering together. And I break things just to figure out how to fix them.
+I like contributing to open source, experimenting with Linux, and bringing research and software engineering together.
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=sh-bd&theme=default&hide_border=true)](https://git.io/streak-stats)
 
