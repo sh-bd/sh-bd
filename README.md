@@ -37,11 +37,7 @@ I like contributing to open source, experimenting with Linux, and bringing resea
 
 <h2><a href="SCHOLAR_URL"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EhsanulHaqueSiam/EhsanulHaqueSiam/main/assets/after-hours/research-dark.svg"><img src="https://raw.githubusercontent.com/EhsanulHaqueSiam/EhsanulHaqueSiam/main/assets/after-hours/research-light.svg" alt="Research" height="40"></picture></a></h2>
 
-**A Computationally Efficient Hybrid LSTM-MobileNetV2 Architecture for Detecting ASD from Facial Image: A Benchmark Study** · ICRPSET 2026 · Second author
-
-<!-- More papers (hidden for now)
-[**PAPER_2_TITLE**](PAPER_2_DOI_OR_URL) · PAPER_2_VENUE_AND_YEAR
--->
+**A Computationally Efficient Hybrid LSTM-MobileNetV2 Architecture for Detecting ASD from Facial Image: A Benchmark Study** · ICRPSET 2026
 
 ---
 
